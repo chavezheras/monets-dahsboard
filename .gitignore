@@ -1,0 +1,15 @@
+# .gitignore – keep it in the root of your repo
+
+# 1. Python virtual environment
+venv/           # or .venv/, env/, etc.
+
+# 2. Common Python artifacts
+__pycache__/
+*.py[cod]
+*.so
+
+# 3. IDE files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
